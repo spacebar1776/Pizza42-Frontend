@@ -1,27 +1,23 @@
 import React from "react";
 
 export const HeroBanner = () => {
-  const logo = "https://cdn.auth0.com/blog/developer-hub/react-logo.svg";
-
   return (
-    <div className="hero-banner hero-banner--pink-yellow">
+    <div className="hero-banner">
       <div className="hero-banner__logo">
-        <img className="hero-banner__image" src={logo} alt="React logo" />
+        <img
+          className="hero-banner__image"
+          src="/company-logo.png"
+          alt="Pizza 42"
+        />
       </div>
-      <h1 className="hero-banner__headline">Hello, React World!</h1>
+
+      <h1 className="hero-banner__headline">
+        Pizza 42
+      </h1>
+
       <p className="hero-banner__description">
-        This is a sample application that demonstrates the authentication flow
-        for React apps using <strong>Auth0</strong>.
+        Authentication using React and Auth0.
       </p>
-      <a
-        id="code-sample-link"
-        target="_blank"
-        rel="noopener noreferrer"
-        href="https://developer.auth0.com/resources/code-samples/spa/react/basic-authentication"
-        className="button button--secondary"
-      >
-        Check out the React code sample →
-      </a>
     </div>
   );
 };
